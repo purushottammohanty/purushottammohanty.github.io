@@ -1,0 +1,21 @@
+---
+title: "Research"
+title-block-banner: false
+toc: false
+---
+
+## Working Papers
+
+**Too Big to Govern? The Economic Returns to Splitting Districts in India** (co-authored)
+
+The paper studies the effect of decentralization on development using data on district splitting in India. Using a staggered difference-in-difference design, we find positive effects of district splitting on local economic performance as measured by nightlights.
+
+## Predoctoral Research
+
+**Exporter Re-Entry and Trade Liberalization: Evidence from Mexico** (Master's Thesis)
+
+The paper provides novel insights into firm- and market-based factors affecting exporter re-entry. It exploits the Mexico-Japan FTA in a difference-in-difference design to find a negative effect of the FTA on exporter re-entry. The effect can be attributed almost entirely to sectors with large fixed costs.
+
+**A study into the role of ROSCAs as an informal financial system for households in slums of Delhi** (with Prashant Kumar and Aditya Raj)
+
+The paper studies the role of Rotating Savings and Credit Associations (ROSCAs) as an informal financial system in the context of urban slums in New Delhi. It finds that ROSCAs have attributes that provide several advantages over formal banking systems, which allow them to coexist.

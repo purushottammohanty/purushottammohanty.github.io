@@ -17,6 +17,7 @@ website:
 
     left:
       - text: Research
+        href: research.qmd
       - text: Blog
         href: posts.qmd
       - text: CV

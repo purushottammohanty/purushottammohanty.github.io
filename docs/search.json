@@ -35,6 +35,27 @@
     "text": "Get Publications for all Authors\nI use the author names that I extracted earlier to get all the publications for all the faculties.\n\n# total number of faculty at Stanford with industry affiliation\nn_fac_with_ind_affil = NROW(faculty[faculty$industry_affil == 1, 'name'])\n\n# get publications for all such professors\ndf_final = lapply(1:n_fac_with_ind_affil, function(i){\n  # faculty name\n  fac_name = faculty[faculty$industry_affil == 1, 'name'][i]\n  # get publications data frame using function built earlier\n  get_faculty_pubs(fac_name)\n})\n\n# append all the data\ndf_final = bind_rows(df_final)\n\nNote that some authors do not have a Google Scholar profile. In the case, the function simply outputs a NULL value."
   },
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Too Big to Govern? The Economic Returns to Splitting Districts in India (co-authored)\nThe paper studies the effect of decentralization on development using data on district splitting in India. Using a staggered difference-in-difference design, we find positive effects of district splitting on local economic performance as measured by nightlights."
+  },
+  {
+    "objectID": "research.html#working-papers",
+    "href": "research.html#working-papers",
+    "title": "Research",
+    "section": "",
+    "text": "Too Big to Govern? The Economic Returns to Splitting Districts in India (co-authored)\nThe paper studies the effect of decentralization on development using data on district splitting in India. Using a staggered difference-in-difference design, we find positive effects of district splitting on local economic performance as measured by nightlights."
+  },
+  {
+    "objectID": "research.html#predoctoral-research",
+    "href": "research.html#predoctoral-research",
+    "title": "Research",
+    "section": "Predoctoral Research",
+    "text": "Predoctoral Research\nExporter Re-Entry and Trade Liberalization: Evidence from Mexico (Master’s Thesis)\nThe paper provides novel insights into firm- and market-based factors affecting exporter re-entry. It exploits the Mexico-Japan FTA in a difference-in-difference design to find a negative effect of the FTA on exporter re-entry. The effect can be attributed almost entirely to sectors with large fixed costs.\nA study into the role of ROSCAs as an informal financial system for households in slums of Delhi (with Prashant Kumar and Aditya Raj)\nThe paper studies the role of Rotating Savings and Credit Associations (ROSCAs) as an informal financial system in the context of urban slums in New Delhi. It finds that ROSCAs have attributes that provide several advantages over formal banking systems, which allow them to coexist."
+  },
+  {
     "objectID": "posts/2022-01-18-gcp-translate.html",
     "href": "posts/2022-01-18-gcp-translate.html",
     "title": "Translate using Google Translate",
