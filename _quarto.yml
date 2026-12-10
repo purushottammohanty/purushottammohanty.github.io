@@ -1,0 +1,68 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/cv/purushottam-mohanty-cv.pdf
+
+# Meta
+description-meta: "Purushottam Mohanty, PhD student in Economics at Duke University"
+author-meta: "Purushottam Mohanty"
+
+website:
+  title: "Home"
+  image: "files/profiles/profilephoto1.jpg"
+
+  navbar:
+    background: light
+
+    left:
+      - text: Research
+      - text: Blog
+        href: posts.qmd
+      - text: CV
+        href: files/cv/purushottam-mohanty-cv.pdf
+        target: _blank
+
+    right:
+      - icon: github
+        href: https://github.com/purushottammohanty/purushottammohanty.github.io
+        target: _blank
+
+  page-navigation: true
+
+  page-footer:
+    left: "[Purushottam Mohanty](https://github.com/purushottammohanty) &copy; <script>document.write(new Date().getFullYear())</script>"
+    right:
+      - icon: github
+        href: https://github.com/purushottammohanty
+        target: _blank
+
+  search:
+    location: navbar
+    type: textbox
+
+  reader-mode: true
+
+  draft-mode: unlinked
+
+  repo-url: https://github.com/purushottammohanty/purushottammohanty.github.io
+
+  open-graph: true
+
+  twitter-card: true
+
+  site-url: "https://purushottammohanty.github.io"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    footnotes-hover: true
+    code-copy: true
+    code-link: true
+    code-overflow: wrap
+    fig-align: center
+    link-external-icon: false
+    link-external-newwindow: true
+    email-obfuscation: javascript
