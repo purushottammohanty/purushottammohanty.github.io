@@ -6,11 +6,11 @@ image: "files/images/projects/global-migration-stock.jpg"
 ---
 
 ::: {.project}
-[![](files/images/projects/global-migration-stock.jpg){fig-alt="The Global Migration Stock site, showing a world map of where people from India live"}](https://purushottammohanty.github.io/global-migration-stock/)
-
 ## [Global Migration Stock](https://purushottammohanty.github.io/global-migration-stock/)
+
+[![](files/images/projects/global-migration-stock.jpg){fig-alt="The Global Migration Stock site, showing a world map of where people from India live"}](https://purushottammohanty.github.io/global-migration-stock/)
 
 An interactive map of where people from every country live, and where every country's migrants come from, between 1990 and 2024. It covers 233 countries and areas using the UN's International Migrant Stock 2024.
 
-[View the site](https://purushottammohanty.github.io/global-migration-stock/) · [Code on GitHub](https://github.com/purushottammohanty/global-migration-stock)
+[View the site](https://purushottammohanty.github.io/global-migration-stock/)
 :::
