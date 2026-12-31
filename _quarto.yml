@@ -18,6 +18,8 @@ website:
     left:
       - text: Research
         href: research.qmd
+      - text: Projects
+        href: projects.qmd
       - text: Blog
         href: posts.qmd
       - text: CV
